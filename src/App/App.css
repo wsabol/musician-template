@@ -71,7 +71,7 @@ body {
   overflow: hidden;
   color: #212121;
   background-color: #fafafa;
-  background-image: url('/assets/background.jpg');
+  background-image: url('../assets/background.jpg');
   background-size: cover;
   height: 100vh;
 }
